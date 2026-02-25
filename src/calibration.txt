@@ -1,0 +1,4 @@
+origin_x_px=509.0
+origin_y_px=328.0
+px_per_mm_x=-2.033333333333333
+px_per_mm_y=-2.62
